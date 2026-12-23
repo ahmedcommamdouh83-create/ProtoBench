@@ -1,0 +1,120 @@
+{
+ "boards": 13,
+ "wires": 770,
+ "parts": {
+  "PSU5V": 1,
+  "NE555": 2,
+  "RES 10k": 6,
+  "POT 100k": 1,
+  "CAP_ELEC 10uF": 6,
+  "CAP_CER 100nF": 52,
+  "RES 1k": 6,
+  "RES 68k": 1,
+  "SPDT": 5,
+  "LED green": 1,
+  "BUTTON": 5,
+  "74LS192": 14,
+  "74LS157": 11,
+  "DIPSW4": 6,
+  "SIP9 10k": 3,
+  "74LS74": 1,
+  "74LS393": 1,
+  "NPN": 1,
+  "BUZZER": 1,
+  "LED red": 1,
+  "LED yellow": 1,
+  "74LS47": 6,
+  "RES 330R": 48,
+  "SEG7_CA": 7,
+  "PNP": 1,
+  "74LS14": 1,
+  "74LS00": 1,
+  "74LS04": 1,
+  "74LS08": 2,
+  "74LS32": 3,
+  "74LS02": 1,
+  "74LS20": 1,
+  "74LS25": 4,
+  "CAP_ELEC 470uF": 2
+ },
+ "boardUse": [
+  {
+   "id": "B1",
+   "label": "CLOCK SOURCE + MODE SWITCHES",
+   "columnsUsed": 53,
+   "parts": 17
+  },
+  {
+   "id": "B2",
+   "label": "PUSH BUTTONS + DEBOUNCE",
+   "columnsUsed": 49,
+   "parts": 16
+  },
+  {
+   "id": "B3",
+   "label": "STOPWATCH PRESET (DIP)",
+   "columnsUsed": 61,
+   "parts": 9
+  },
+  {
+   "id": "B4",
+   "label": "CLOCK COUNTERS 24H",
+   "columnsUsed": 55,
+   "parts": 6
+  },
+  {
+   "id": "B5",
+   "label": "12H COUNTER + PULSE SELECT",
+   "columnsUsed": 52,
+   "parts": 6
+  },
+  {
+   "id": "B6",
+   "label": "STOPWATCH COUNTERS",
+   "columnsUsed": 55,
+   "parts": 6
+  },
+  {
+   "id": "B7",
+   "label": "CONTROL LOGIC",
+   "columnsUsed": 49,
+   "parts": 6
+  },
+  {
+   "id": "B8",
+   "label": "CONTROL LOGIC 2",
+   "columnsUsed": 53,
+   "parts": 6
+  },
+  {
+   "id": "B9",
+   "label": "EXPIRY + BUZZER",
+   "columnsUsed": 52,
+   "parts": 11
+  },
+  {
+   "id": "B10",
+   "label": "DISPLAY MUX",
+   "columnsUsed": 55,
+   "parts": 6
+  },
+  {
+   "id": "B11",
+   "label": "DECODERS 74LS47",
+   "columnsUsed": 55,
+   "parts": 6
+  },
+  {
+   "id": "B12",
+   "label": "SEGMENT RESISTORS 330R",
+   "columnsUsed": 49,
+   "parts": 48
+  },
+  {
+   "id": "B13",
+   "label": "DISPLAYS",
+   "columnsUsed": 56,
+   "parts": 9
+  }
+ ]
+}

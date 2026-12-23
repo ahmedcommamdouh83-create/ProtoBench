@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ProtoBench &mdash; virtual electronics lab</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ProtoBench is a virtual electronics lab: build, wire and simulate breadboard circuits in your browser.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="route-home">
+
+<header id="topnav">
+  <a class="brand" href="#/home" aria-label="ProtoBench home">
+    <svg class="brand-mark" viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="3" fill="#F5EFE5"/><g fill="#5B172F"><circle cx="8" cy="7" r="1.6"/><circle cx="14" cy="7" r="1.6"/><circle cx="20" cy="7" r="1.6"/><circle cx="8" cy="21" r="1.6"/><circle cx="14" cy="21" r="1.6"/><circle cx="20" cy="21" r="1.6"/></g><rect x="4" y="12.6" width="20" height="2.8" rx="1" fill="#A65C70"/></svg>
+    <span class="brand-name">Proto<b>Bench</b></span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#/home" data-route="home">Home</a>
+    <a href="#/simulator" data-route="simulator">Simulator</a>
+    <a href="#/components" data-route="components">Components</a>
+    <a href="#/learn" data-route="learn">Learn</a>
+    <a href="#/projects" data-route="projects">Projects</a>
+    <a href="#/workspace" data-route="workspace">My Workspace</a>
+  </nav>
+  <span class="flex"></span>
+  <span id="nav-proj" class="nav-proj" title="Project open in the simulator"></span>
+  <a class="nav-cta" href="#/simulator">Open simulator</a>
+</header>
+
+<main id="views">
+  <section id="view-home" class="view page" data-view="home"></section>
+  <section id="view-components" class="view page" data-view="components"></section>
+  <section id="view-learn" class="view page" data-view="learn"></section>
+  <section id="view-projects" class="view page" data-view="projects"></section>
+  <section id="view-workspace" class="view page" data-view="workspace"></section>
+
+  <section id="view-simulator" class="view" data-view="simulator">
+    <div id="app">
+      <header id="toolbar">
+        <div id="tb1" class="tbrow"></div>
+        <div id="tb2" class="tbrow"></div>
+      </header>
+
+      <aside id="library">
+        <div class="side-h"><b>Parts library</b><a class="side-link" href="#/components">Browse all &rarr;</a></div>
+        <div class="searchbox"><input id="lib-search" type="search" placeholder="Search parts (74LS192, resistor...)" autocomplete="off"></div>
+        <div id="lib-list"></div>
+        <div class="lib-foot">Drag a part onto a breadboard. Pin 1 snaps to the nearest hole: <span class="okc">green</span> = valid, <span class="badc">red</span> = invalid. Or click a part, then click the board.</div>
+      </aside>
+
+      <div id="workspace">
+        <div id="lockbadge"><span id="lockicon"></span> Simulating &mdash; editing locked</div>
+        <div id="zoomstat"><span id="status-zoom">100%</span></div>
+        <div id="probe-tip"></div>
+      </div>
+
+      <aside id="sidebar">
+        <section class="panel" id="sec-props"><h3><span>Properties</span></h3><div class="body" id="props-body"></div></section>
+        <section class="panel" id="sec-readouts"><h3><span>Readouts</span></h3><div class="body" id="ro-body"></div></section>
+        <section class="panel" id="sec-diag"><h3><span>Diagnostics</span><span id="diag-count" class="counts"></span></h3><div class="body" id="diag-body"></div></section>
+        <section class="panel" id="sec-sig"><h3><span>Signals</span></h3><div class="body" id="sig-body"></div></section>
+      </aside>
+
+      <footer id="statusbar">
+        <span id="status-hole" class="mono"></span>
+        <span class="flex"></span>
+        <span id="status-hint"></span>
+      </footer>
+    </div>
+  </section>
+</main>
+<div id="toasts"></div>
+<div id="modal-root"></div>
+<input type="file" id="file-input" accept=".json,application/json" style="display:none">
+<input type="file" id="ws-import-input" accept=".json,application/json" multiple style="display:none">
+
+<script src="js/core/namespace.js"></script>
+<script src="js/core/geometry.js"></script>
+<script src="js/core/parts.js"></script>
+<script src="js/core/project.js"></script>
+<script src="js/core/netlist.js"></script>
+<script src="js/core/models.js"></script>
+<script src="js/core/sim.js"></script>
+<script src="js/core/project_ops.js"></script>
+<script src="js/circuit/clock_circuit.js"></script>
+<script src="js/circuit/examples.js"></script>
+<script src="js/ui/theme.js"></script>
+<script src="js/ui/svgutil.js"></script>
+<script src="js/ui/compat.js"></script>
+<script src="js/ui/viewport.js"></script>
+<script src="js/ui/board_render.js"></script>
+<script src="js/ui/part_render.js"></script>
+<script src="js/ui/wire_render.js"></script>
+<script src="js/ui/history.js"></script>
+<script src="js/ui/storage.js"></script>
+<script src="js/ui/workspace_store.js"></script>
+<script src="js/ui/audio.js"></script>
+<script src="js/ui/interaction.js"></script>
+<script src="js/ui/wire_tool.js"></script>
+<script src="js/ui/panels.js"></script>
+<script src="js/ui/sim_controls.js"></script>
+<script src="js/ui/app.js"></script>
+<script src="js/ui/content.js"></script>
+<script src="js/ui/thumbnail.js"></script>
+<script src="js/ui/pages.js"></script>
+<script src="js/ui/shell.js"></script>
+</body>
+</html>
