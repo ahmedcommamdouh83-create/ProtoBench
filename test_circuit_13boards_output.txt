@@ -1,0 +1,53 @@
+static diagnostics: errors 0 warnings 0
+
+[1] Power-on reset
+  PASS clock reads 00:00:00 after power-on reset
+  PASS 12h counter cleared at reset (00 = shown as 12)
+  PASS PM = 0 (AM) at midnight
+  PASS displays show 000000, A/P off in 24h mode
+  PASS stopwatch preset loaded from DIP at power-on (00:00:15)
+
+[2] 24-hour counting at 1 Hz (555 + 74LS192 chain)
+  PASS after 3661 s the clock shows ≈ 3661 × 0.988 s (1.4 % slow 555, trim with the pot) → 01:00:1x
+  PASS 1 Hz oscillator: 98–99 counts in 100 s (f = 0.988 Hz)
+
+[3] Fast speed (second 555) for testing
+  PASS fast clock ≈ 105 Hz
+
+[4] Rollover 23:59:59 → 00:00:00 and 12h/AM-PM tracking (fast clock)
+  PASS reached 12:xx (12 PM shown as 12 P)
+  PASS reached 13:xx (shown as 01 P)
+  PASS rolled over 23:59:59 → 00:00:00
+  PASS 12h value + A/P letter always consistent with 24h counter
+  PASS A/P display OFF again in 24-hour mode
+
+[5] Manual time setting
+  PASS SET HOUR pressed twice → hours +2
+  PASS SET MIN pressed once → minutes +1
+  PASS seconds frozen while in SET mode
+  PASS SEC RESET clears seconds
+  PASS hour can be set to 23 with the button
+  PASS hour button wraps 23 → 00
+  PASS clock runs again after leaving SET mode
+
+[6] Countdown stopwatch
+  PASS MODE=stopwatch: displays show countdown 000015
+  PASS counting down (~00:00:10 after 5 s)
+  PASS stops at 00:00:00
+  PASS EXP latch set
+  PASS buzzer ON at expiry
+  PASS still 00:00:00 (no wrap to 99)
+  PASS buzzer auto-off after predefined time (~8 s, 74LS393)
+  PASS LOAD loads DIP value 01:01:05
+  PASS borrow 01:01:05 → 01:00:59 (tens re-loaded with 5)
+  PASS borrow across hours 01:00:xx → 00:59:xx
+  PASS STOP pauses the countdown
+  PASS expired again → buzzer on
+  PASS LOAD/STOP key silences the buzzer
+
+[7] System reset
+  PASS RESET → clock 00:00:00 and 12h = 12
+
+Simulated 4671.0 s in 0.4 s wall; events 3091173
+
+RESULT: 34 passed, 0 failed

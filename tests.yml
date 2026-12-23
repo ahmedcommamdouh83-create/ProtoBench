@@ -1,0 +1,20 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Engine unit tests
+        run: node tests/run.js
+      - name: Regenerate the 7-board circuit
+        run: node tools/gen_circuit.js
+      - name: Full-circuit acceptance test (7 boards)
+        run: node tools/test_circuit.js
+      - name: Full-circuit acceptance test (13-board reference)
+        run: |
+          node tools/gen_circuit_13boards.js
+          node tools/test_circuit_13boards.js

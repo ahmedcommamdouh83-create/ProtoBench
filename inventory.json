@@ -1,0 +1,82 @@
+{
+ "boards": 7,
+ "wires": 458,
+ "parts": {
+  "PSU5V": 1,
+  "NE555": 2,
+  "RES 10k": 6,
+  "POT 100k": 1,
+  "CAP_ELEC 10uF": 6,
+  "CAP_CER 100nF": 40,
+  "RES 1k": 6,
+  "RES 68k": 1,
+  "SPDT": 5,
+  "LED green": 1,
+  "BUTTON": 5,
+  "74LS192": 8,
+  "74LS157": 3,
+  "74LS74": 1,
+  "74LS393": 1,
+  "NPN": 1,
+  "BUZZER": 1,
+  "LED red": 1,
+  "LED yellow": 1,
+  "PNP": 1,
+  "74LS47": 6,
+  "SEG7_CA": 7,
+  "RES 330R": 48,
+  "74LS14": 1,
+  "74LS00": 1,
+  "74LS04": 1,
+  "74LS08": 2,
+  "74LS32": 4,
+  "74LS02": 1,
+  "74LS10": 1,
+  "74LS20": 1,
+  "74LS25": 4,
+  "CAP_ELEC 470uF": 2
+ },
+ "boardUse": [
+  {
+   "id": "B1",
+   "label": "CLOCK SOURCE + SWITCHES",
+   "lastColumn": 60,
+   "gap": 1
+  },
+  {
+   "id": "B2",
+   "label": "BUTTONS + BUZZER",
+   "lastColumn": 62,
+   "gap": 1
+  },
+  {
+   "id": "B3",
+   "label": "UP/DOWN COUNTERS",
+   "lastColumn": 63,
+   "gap": 1
+  },
+  {
+   "id": "B4",
+   "label": "12H COUNTER + HOUR MUX",
+   "lastColumn": 62,
+   "gap": 1
+  },
+  {
+   "id": "B5",
+   "label": "DECODERS 74LS47",
+   "lastColumn": 63,
+   "gap": 1
+  },
+  {
+   "id": "B6",
+   "label": "CONTROL LOGIC + A/P DRIVER",
+   "lastColumn": 63,
+   "gap": 1
+  },
+  {
+   "id": "B7",
+   "label": "DISPLAYS + SEGMENT RESISTORS",
+   "lastColumn": 62
+  }
+ ]
+}
